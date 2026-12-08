@@ -1,0 +1,426 @@
+{
+  "replace_spaces.py": [
+    {
+      "label": "'мама мыла раму'",
+      "input": [
+        "мама мыла раму"
+      ],
+      "output": "Предложение после замены: мама_мыла_раму",
+      "actual": "Предложение после замены: мама_мыла_раму",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "' а  б '",
+      "input": [
+        " а  б "
+      ],
+      "output": "Предложение после замены: _а__б_",
+      "actual": "Предложение после замены: _а__б_",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "''",
+      "input": [
+        ""
+      ],
+      "output": "Предложение после замены: ",
+      "actual": "Предложение после замены: ",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'а\\tб'",
+      "input": [
+        "а\tб"
+      ],
+      "output": "Предложение после замены: а\tб",
+      "actual": "Предложение после замены: а\tб",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'a\\xa0b c'",
+      "input": [
+        "a b c"
+      ],
+      "output": "Предложение после замены: a b_c",
+      "actual": "Предложение после замены: a b_c",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "remove_middle.py": [
+    {
+      "label": "кот",
+      "input": [
+        "кот"
+      ],
+      "output": "Результат: кт",
+      "actual": "Результат: кт",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "полк",
+      "input": [
+        "полк"
+      ],
+      "output": "Результат: пк",
+      "actual": "Результат: пк",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "я",
+      "input": [
+        "я"
+      ],
+      "output": "Результат: ",
+      "actual": "Результат: ",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "ab",
+      "input": [
+        "ab"
+      ],
+      "output": "Результат: ",
+      "actual": "Результат: ",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "орбита",
+      "input": [
+        "орбита"
+      ],
+      "output": "Результат: орта",
+      "actual": "Результат: орта",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "пустая строка",
+      "input": [
+        ""
+      ],
+      "output": "Ошибка: слово не должно быть пустым",
+      "code": 1,
+      "actual": "Ошибка: слово не должно быть пустым",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "justify_text.py": [
+    {
+      "label": "длина 9",
+      "input": [
+        "два слова",
+        "9"
+      ],
+      "output": "два слова",
+      "actual": "два слова",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "длина 17",
+      "input": [
+        "мама мыла раму",
+        "17"
+      ],
+      "output": "мама   мыла  раму",
+      "actual": "мама   мыла  раму",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "длина 6",
+      "input": [
+        "а б",
+        "6"
+      ],
+      "output": "а    б",
+      "actual": "а    б",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "длина 6",
+      "input": [
+        "а  б в",
+        "6"
+      ],
+      "output": "а  б в",
+      "actual": "а  б в",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "длина 8",
+      "input": [
+        "а б в",
+        "8"
+      ],
+      "output": "а   б  в",
+      "actual": "а   б  в",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'два слова'",
+      "input": [
+        "два слова",
+        "8"
+      ],
+      "output": "Ошибка: недопустимая длина",
+      "code": 1,
+      "actual": "Ошибка: недопустимая длина",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "'слово'",
+      "input": [
+        "слово",
+        "10"
+      ],
+      "output": "Ошибка: нужно не менее двух слов",
+      "code": 1,
+      "actual": "Ошибка: нужно не менее двух слов",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "' два слова'",
+      "input": [
+        " два слова",
+        "12"
+      ],
+      "output": "Ошибка: допустимы только пробелы между словами",
+      "code": 1,
+      "actual": "Ошибка: допустимы только пробелы между словами",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "''",
+      "input": [
+        "",
+        "4"
+      ],
+      "output": "Ошибка: нужно не менее двух слов",
+      "code": 1,
+      "actual": "Ошибка: нужно не менее двух слов",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "'а\\tб в'",
+      "input": [
+        "а\tб в",
+        "10"
+      ],
+      "output": "Ошибка: допустимы только пробелы между словами",
+      "code": 1,
+      "actual": "Ошибка: допустимы только пробелы между словами",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "individual_01.py": [
+    {
+      "label": "'мама налила чай'",
+      "input": [
+        "мама налила чай"
+      ],
+      "output": "м м н",
+      "actual": "м м н",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'МН мн'",
+      "input": [
+        "МН мн"
+      ],
+      "output": "м н",
+      "actual": "м н",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'ннм'",
+      "input": [
+        "ннм"
+      ],
+      "output": "н н м",
+      "actual": "н н м",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'около дома'",
+      "input": [
+        "около дома"
+      ],
+      "output": "м",
+      "actual": "м",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "''",
+      "input": [
+        ""
+      ],
+      "output": "Не найдено",
+      "actual": "Не найдено",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'Кот.'",
+      "input": [
+        "Кот."
+      ],
+      "output": "Не найдено",
+      "actual": "Не найдено",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "individual_02.py": [
+    {
+      "label": "'ЖЫраф и шЫна!'",
+      "input": [
+        "ЖЫраф и шЫна!"
+      ],
+      "output": "ЖЫраф шЫна",
+      "actual": "ЖЫраф шЫна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'«машЫна», жЫзнь. жЫзнь!'",
+      "input": [
+        "«машЫна», жЫзнь. жЫзнь!"
+      ],
+      "output": "машЫна жЫзнь жЫзнь",
+      "actual": "машЫна жЫзнь жЫзнь",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'жизнь и шина'",
+      "input": [
+        "жизнь и шина"
+      ],
+      "output": "Ошибок нет",
+      "actual": "Ошибок нет",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "''",
+      "input": [
+        ""
+      ],
+      "output": "Ошибок нет",
+      "actual": "Ошибок нет",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'«…» !'",
+      "input": [
+        "«…» !"
+      ],
+      "output": "Ошибок нет",
+      "actual": "Ошибок нет",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'ж-ы шы'",
+      "input": [
+        "ж-ы шы"
+      ],
+      "output": "шы",
+      "actual": "шы",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "individual_03.py": [
+    {
+      "label": "'Мир или тишина.'",
+      "input": [
+        "Мир или тишина.",
+        "X"
+      ],
+      "output": "Результат: 'Мир или тишXина.'",
+      "actual": "Результат: 'Мир или тишXина.'",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'и.'",
+      "input": [
+        "и.",
+        "а"
+      ],
+      "output": "Результат: 'аи.'",
+      "actual": "Результат: 'аи.'",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'И.'",
+      "input": [
+        "И.",
+        "с"
+      ],
+      "output": "Вставка невозможна\nРезультат: 'И.'",
+      "actual": "Вставка невозможна\nРезультат: 'И.'",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'.'",
+      "input": [
+        ".",
+        "к"
+      ],
+      "output": "Вставка невозможна\nРезультат: '.'",
+      "actual": "Вставка невозможна\nРезультат: '.'",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'Они пришли.'",
+      "input": [
+        "Они пришли.",
+        "Н"
+      ],
+      "output": "Результат: 'Они пришлНи.'",
+      "actual": "Результат: 'Они пришлНи.'",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "'Мир.'",
+      "input": [
+        "Мир.",
+        "ц"
+      ],
+      "output": "Результат: 'Мцир.'",
+      "actual": "Результат: 'Мцир.'",
+      "returncode": 0,
+      "passed": true
+    }
+  ]
+}
