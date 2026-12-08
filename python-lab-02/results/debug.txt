@@ -1,0 +1,24 @@
+Breakpoint 1 at finite_sum.py:11
+> finite_sum.py(11)<module>()
+-> total += log(k * x) / (k * k)
+(Pdb) (1, 0.0)
+(Pdb) > finite_sum.py(10)<module>()
+-> for k in range(1, n + 1):
+(Pdb) 0.6931471806
+(Pdb) > finite_sum.py(11)<module>()
+-> total += log(k * x) / (k * k)
+(Pdb) (2, 0.6931471806)
+(Pdb) > finite_sum.py(10)<module>()
+-> for k in range(1, n + 1):
+(Pdb) 1.0397207708
+(Pdb) > finite_sum.py(11)<module>()
+-> total += log(k * x) / (k * k)
+(Pdb) (3, 1.0397207708)
+(Pdb) > finite_sum.py(10)<module>()
+-> for k in range(1, n + 1):
+(Pdb) 1.2388051563
+(Pdb) S = 1.2388051563
+The program finished and will be restarted
+> finite_sum.py(1)<module>()
+-> from math import log
+(Pdb) 
