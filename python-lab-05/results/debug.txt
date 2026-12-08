@@ -1,0 +1,28 @@
+Breakpoint 1 at workers.py:8
+Команды: add, list, select N, help, exit
+Запись добавлена
+Запись добавлена
+Запись добавлена
+> workers.py(8)select_workers()
+-> qualifies = experience > period
+(Pdb) ('Андреева А. А.', 2015, 11, 10)
+(Pdb) > workers.py(9)select_workers()
+-> if qualifies:
+(Pdb) True
+(Pdb) > workers.py(8)select_workers()
+-> qualifies = experience > period
+(Pdb) ('Белов Б. Б.', 2016, 10, 10)
+(Pdb) > workers.py(9)select_workers()
+-> if qualifies:
+(Pdb) False
+(Pdb) > workers.py(8)select_workers()
+-> qualifies = experience > period
+(Pdb) ('Волков В. В.', 2026, 0, 10)
+(Pdb) > workers.py(9)select_workers()
+-> if qualifies:
+(Pdb) False
+(Pdb) Андреева А. А.: 11
+The program finished and will be restarted
+> workers.py(1)<module>()
+-> HELP = "Команды: add, list, select N, help, exit"
+(Pdb) 
