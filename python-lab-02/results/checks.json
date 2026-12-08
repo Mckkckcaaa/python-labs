@@ -1,0 +1,930 @@
+{
+  "branch.py": [
+    {
+      "label": "x = -100",
+      "input": [
+        "-100"
+      ],
+      "output": "y = 20000.862319",
+      "actual": "y = 20000.862319",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = -1",
+      "input": [
+        "-1"
+      ],
+      "output": "y = 2.540302",
+      "actual": "y = 2.540302",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0",
+      "input": [
+        "0"
+      ],
+      "output": "y = 1.000000",
+      "actual": "y = 1.000000",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0.001",
+      "input": [
+        "0.001"
+      ],
+      "output": "y = 1.001000",
+      "actual": "y = 1.001000",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 4.999",
+      "input": [
+        "4.999"
+      ],
+      "output": "y = 5.999000",
+      "actual": "y = 5.999000",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 5",
+      "input": [
+        "5"
+      ],
+      "output": "y = -25.544021",
+      "actual": "y = -25.544021",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 6",
+      "input": [
+        "6"
+      ],
+      "output": "y = -36.536573",
+      "actual": "y = -36.536573",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 100",
+      "input": [
+        "100"
+      ],
+      "output": "y = -10000.873297",
+      "actual": "y = -10000.873297",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "-101"
+      ],
+      "output": "Ошибка: x вне [-100, 100]",
+      "code": 1,
+      "actual": "Ошибка: x вне [-100, 100]",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "101"
+      ],
+      "output": "Ошибка: x вне [-100, 100]",
+      "code": 1,
+      "actual": "Ошибка: x вне [-100, 100]",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "season_if.py": [
+    {
+      "label": "месяц 0",
+      "input": [
+        "0"
+      ],
+      "output": "Ошибка: номер месяца",
+      "actual": "Ошибка: номер месяца",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 1",
+      "input": [
+        "1"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 2",
+      "input": [
+        "2"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 3",
+      "input": [
+        "3"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 4",
+      "input": [
+        "4"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 5",
+      "input": [
+        "5"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 6",
+      "input": [
+        "6"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 7",
+      "input": [
+        "7"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 8",
+      "input": [
+        "8"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 9",
+      "input": [
+        "9"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 10",
+      "input": [
+        "10"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 11",
+      "input": [
+        "11"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 12",
+      "input": [
+        "12"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 13",
+      "input": [
+        "13"
+      ],
+      "output": "Ошибка: номер месяца",
+      "actual": "Ошибка: номер месяца",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "season_match.py": [
+    {
+      "label": "месяц 0",
+      "input": [
+        "0"
+      ],
+      "output": "Ошибка: номер месяца",
+      "actual": "Ошибка: номер месяца",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 1",
+      "input": [
+        "1"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 2",
+      "input": [
+        "2"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 3",
+      "input": [
+        "3"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 4",
+      "input": [
+        "4"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 5",
+      "input": [
+        "5"
+      ],
+      "output": "Весна",
+      "actual": "Весна",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 6",
+      "input": [
+        "6"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 7",
+      "input": [
+        "7"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 8",
+      "input": [
+        "8"
+      ],
+      "output": "Лето",
+      "actual": "Лето",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 9",
+      "input": [
+        "9"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 10",
+      "input": [
+        "10"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 11",
+      "input": [
+        "11"
+      ],
+      "output": "Осень",
+      "actual": "Осень",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 12",
+      "input": [
+        "12"
+      ],
+      "output": "Зима",
+      "actual": "Зима",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "месяц 13",
+      "input": [
+        "13"
+      ],
+      "output": "Ошибка: номер месяца",
+      "actual": "Ошибка: номер месяца",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "finite_sum.py": [
+    {
+      "label": "n = 0, x = 1",
+      "input": [
+        "0",
+        "1"
+      ],
+      "output": 0,
+      "tolerance": 5.1e-11,
+      "actual": "S = 0.0000000000",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "n = 1, x = 1",
+      "input": [
+        "1",
+        "1"
+      ],
+      "output": 0.0,
+      "tolerance": 5.1e-11,
+      "actual": "S = 0.0000000000",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "n = 1, x = 2",
+      "input": [
+        "1",
+        "2"
+      ],
+      "output": 0.6931471805599453,
+      "tolerance": 5.1e-11,
+      "actual": "S = 0.6931471806",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "n = 3, x = 0.5",
+      "input": [
+        "3",
+        "0.5"
+      ],
+      "output": -0.6480955018812603,
+      "tolerance": 5.1e-11,
+      "actual": "S = -0.6480955019",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "n = 10000, x = 100",
+      "input": [
+        "10000",
+        "100"
+      ],
+      "output": 8.511268094900975,
+      "tolerance": 5.1e-11,
+      "actual": "S = 8.5112680949",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "нарушение области",
+      "input": [
+        "-1",
+        "1"
+      ],
+      "output": "Ошибка: недопустимые n или x",
+      "code": 1,
+      "actual": "Ошибка: недопустимые n или x",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "нарушение области",
+      "input": [
+        "10001",
+        "1"
+      ],
+      "output": "Ошибка: недопустимые n или x",
+      "code": 1,
+      "actual": "Ошибка: недопустимые n или x",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "нарушение области",
+      "input": [
+        "3",
+        "0"
+      ],
+      "output": "Ошибка: недопустимые n или x",
+      "code": 1,
+      "actual": "Ошибка: недопустимые n или x",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "нарушение области",
+      "input": [
+        "3",
+        "101"
+      ],
+      "output": "Ошибка: недопустимые n или x",
+      "code": 1,
+      "actual": "Ошибка: недопустимые n или x",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "positive_sum.py": [
+    {
+      "label": "[0]",
+      "input": [
+        "0"
+      ],
+      "output": "Сумма: 0",
+      "actual": "Сумма: 0",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[-3, -2, 0]",
+      "input": [
+        "-3",
+        "-2",
+        "0"
+      ],
+      "output": "Сумма: 0",
+      "actual": "Сумма: 0",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[3, -2, 5, 0]",
+      "input": [
+        "3",
+        "-2",
+        "5",
+        "0"
+      ],
+      "output": "Сумма: 8",
+      "actual": "Сумма: 8",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[7, 0, 125]",
+      "input": [
+        "7",
+        "0",
+        "125"
+      ],
+      "output": "Сумма: 7",
+      "actual": "Сумма: 7",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "sqrt_iteration.py": [
+    {
+      "label": "a = 0",
+      "input": [
+        "0"
+      ],
+      "output": 0.0,
+      "tolerance": 1.1e-12,
+      "actual": "Корень: 0.000000000000\nИтераций: 0\nРасхождение: 0.000e+00",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "a = 0.25",
+      "input": [
+        "0.25"
+      ],
+      "output": 0.5,
+      "tolerance": 1.1e-12,
+      "actual": "Корень: 0.500000000000\nИтераций: 6\nРасхождение: 0.000e+00",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "a = 1",
+      "input": [
+        "1"
+      ],
+      "output": 1.0,
+      "tolerance": 1.1e-12,
+      "actual": "Корень: 1.000000000000\nИтераций: 1\nРасхождение: 0.000e+00",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "a = 2",
+      "input": [
+        "2"
+      ],
+      "output": 1.4142135623730951,
+      "tolerance": 1.1e-12,
+      "actual": "Корень: 1.414213562373\nИтераций: 5\nРасхождение: 2.220e-16",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "a = 1000000",
+      "input": [
+        "1000000"
+      ],
+      "output": 1000.0,
+      "tolerance": 1.1e-12,
+      "actual": "Корень: 1000.000000000000\nИтераций: 15\nРасхождение: 0.000e+00",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "-1"
+      ],
+      "output": "Ошибка: a вне [0, 1000000]",
+      "code": 1,
+      "actual": "Ошибка: a вне [0, 1000000]",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "1000001"
+      ],
+      "output": "Ошибка: a вне [0, 1000000]",
+      "code": 1,
+      "actual": "Ошибка: a вне [0, 1000000]",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "exponential_integral.py": [
+    {
+      "label": "x = 0.1",
+      "input": [
+        "0.1"
+      ],
+      "output": -1.622812813969,
+      "tolerance": 1.51e-10,
+      "actual": "Ei = -1.6228128140\nЧленов: 6\nОценка остатка: 7.716e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0.55",
+      "input": [
+        "0.55"
+      ],
+      "output": 0.615290657124,
+      "tolerance": 1.51e-10,
+      "actual": "Ei = 0.6152906571\nЧленов: 10\nОценка остатка: 2.327e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 1",
+      "input": [
+        "1"
+      ],
+      "output": 1.895117816356,
+      "tolerance": 1.51e-10,
+      "actual": "Ei = 1.8951178163\nЧленов: 12\nОценка остатка: 5.799e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "0.09"
+      ],
+      "output": "Ошибка: x вне [0.1, 1]",
+      "code": 1,
+      "actual": "Ошибка: x вне [0.1, 1]",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "1.01"
+      ],
+      "output": "Ошибка: x вне [0.1, 1]",
+      "code": 1,
+      "actual": "Ошибка: x вне [0.1, 1]",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "individual_01.py": [
+    {
+      "label": "число 1",
+      "input": [
+        "1"
+      ],
+      "output": "Я купил 1 карандаш",
+      "actual": "Я купил 1 карандаш",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 2",
+      "input": [
+        "2"
+      ],
+      "output": "Я купил 2 карандаша",
+      "actual": "Я купил 2 карандаша",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 5",
+      "input": [
+        "5"
+      ],
+      "output": "Я купил 5 карандашей",
+      "actual": "Я купил 5 карандашей",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 11",
+      "input": [
+        "11"
+      ],
+      "output": "Я купил 11 карандашей",
+      "actual": "Я купил 11 карандашей",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 14",
+      "input": [
+        "14"
+      ],
+      "output": "Я купил 14 карандашей",
+      "actual": "Я купил 14 карандашей",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 21",
+      "input": [
+        "21"
+      ],
+      "output": "Я купил 21 карандаш",
+      "actual": "Я купил 21 карандаш",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 24",
+      "input": [
+        "24"
+      ],
+      "output": "Я купил 24 карандаша",
+      "actual": "Я купил 24 карандаша",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "число 100",
+      "input": [
+        "100"
+      ],
+      "output": "Я купил 100 карандашей",
+      "actual": "Я купил 100 карандашей",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "individual_02.py": [
+    {
+      "label": "[3, 2, 1]",
+      "input": [
+        "3",
+        "2",
+        "1"
+      ],
+      "output": "Наибольшее число: 3",
+      "actual": "Наибольшее число: 3",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[1, 3, 2]",
+      "input": [
+        "1",
+        "3",
+        "2"
+      ],
+      "output": "Наибольшее число: 3",
+      "actual": "Наибольшее число: 3",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[1, 2, 3]",
+      "input": [
+        "1",
+        "2",
+        "3"
+      ],
+      "output": "Наибольшее число: 3",
+      "actual": "Наибольшее число: 3",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[-3, -1, -2]",
+      "input": [
+        "-3",
+        "-1",
+        "-2"
+      ],
+      "output": "Наибольшее число: -1",
+      "actual": "Наибольшее число: -1",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[6, 6, 6]",
+      "input": [
+        "6",
+        "6",
+        "6"
+      ],
+      "output": "Наибольшее число: 6",
+      "actual": "Наибольшее число: 6",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "[1.5, 2.1, 2.1]",
+      "input": [
+        "1.5",
+        "2.1",
+        "2.1"
+      ],
+      "output": "Наибольшее число: 2.100000",
+      "actual": "Наибольшее число: 2.100000",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "individual_03.py": [
+    {
+      "label": "единственное решение",
+      "input": [],
+      "output": "Быки: 1, коровы: 9, телята: 90",
+      "actual": "Быки: 1, коровы: 9, телята: 90",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "individual_04.py": [
+    {
+      "label": "x = -0.5",
+      "input": [
+        "-0.5"
+      ],
+      "output": 0.6065306597126334,
+      "tolerance": 1.51e-10,
+      "actual": "Результат: 0.6065306597\nЧленов: 11\nОценка остатка: 1.276e-11\nПроверка math.exp: 0.6065306597\nРасхождение: 1.174e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = -0.2",
+      "input": [
+        "-0.2"
+      ],
+      "output": 0.8187307530779818,
+      "tolerance": 1.51e-10,
+      "actual": "Результат: 0.8187307530\nЧленов: 8\nОценка остатка: 6.494e-11\nПроверка math.exp: 0.8187307531\nРасхождение: 6.211e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0",
+      "input": [
+        "0"
+      ],
+      "output": 1.0,
+      "tolerance": 1.51e-10,
+      "actual": "Результат: 1.0000000000\nЧленов: 1\nОценка остатка: 0.000e+00\nПроверка math.exp: 1.0000000000\nРасхождение: 0.000e+00",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0.2",
+      "input": [
+        "0.2"
+      ],
+      "output": 1.2214027581601699,
+      "tolerance": 1.51e-10,
+      "actual": "Результат: 1.2214027581\nЧленов: 8\nОценка остатка: 6.494e-11\nПроверка math.exp: 1.2214027582\nРасхождение: 6.493e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "x = 0.5",
+      "input": [
+        "0.5"
+      ],
+      "output": 1.6487212707001282,
+      "tolerance": 1.51e-10,
+      "actual": "Результат: 1.6487212707\nЧленов: 11\nОценка остатка: 1.276e-11\nПроверка math.exp: 1.6487212707\nРасхождение: 1.276e-11",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "-0.51"
+      ],
+      "output": "Ошибка: x вне [-0.5, 0.5]",
+      "code": 1,
+      "actual": "Ошибка: x вне [-0.5, 0.5]",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "label": "вне диапазона",
+      "input": [
+        "0.51"
+      ],
+      "output": "Ошибка: x вне [-0.5, 0.5]",
+      "code": 1,
+      "actual": "Ошибка: x вне [-0.5, 0.5]",
+      "returncode": 1,
+      "passed": true
+    }
+  ]
+}
