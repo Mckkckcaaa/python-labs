@@ -1,0 +1,24 @@
+Breakpoint 1 at justify_text.py:8
+> justify_text.py(8)justify()
+-> spaces = quotient + (number < remainder)
+(Pdb) (0, 'мыла', 2, 1, ['мама'])
+(Pdb) > justify_text.py(9)justify()
+-> parts.extend((" " * spaces, word))
+(Pdb) 3
+(Pdb) > justify_text.py(7)justify()
+-> for number, word in enumerate(words[1:]):
+(Pdb) ['мама', '   ', 'мыла']
+(Pdb) > justify_text.py(8)justify()
+-> spaces = quotient + (number < remainder)
+(Pdb) (1, 'раму', 2, 1, ['мама', '   ', 'мыла'])
+(Pdb) > justify_text.py(9)justify()
+-> parts.extend((" " * spaces, word))
+(Pdb) 2
+(Pdb) > justify_text.py(7)justify()
+-> for number, word in enumerate(words[1:]):
+(Pdb) ['мама', '   ', 'мыла', '  ', 'раму']
+(Pdb) мама   мыла  раму
+The program finished and will be restarted
+> justify_text.py(1)<module>()
+-> def justify(text, width):
+(Pdb) 
